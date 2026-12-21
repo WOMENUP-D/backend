@@ -39,6 +39,7 @@ from app.schemas.profession import (
     ProfessionFit,
     ProfessionRead,
     ProfessionSkillRead,
+    SalaryHint,
 )
 from app.services import skills as skill_service
 from app.services.vacancy_courses import program_brief
@@ -63,6 +64,7 @@ class Profession:
     title_i18n: dict[str, str]
     summary_i18n: dict[str, str]
     vacancy_query: str
+    salary: SalaryHint
     skills: tuple[ProfessionSkill, ...]
 
 
@@ -73,6 +75,7 @@ def parse(raw: dict) -> tuple[Profession, ...]:
             title_i18n=item["title"],
             summary_i18n=item["summary"],
             vacancy_query=item["query"],
+            salary=SalaryHint.model_validate(item["salary"]),
             skills=tuple(
                 ProfessionSkill(
                     slug=skill["slug"],
@@ -177,6 +180,7 @@ async def catalogue(session: AsyncSession, user_id: uuid.UUID | None) -> list[Pr
             slug=item.slug,
             title_i18n=item.title_i18n,
             summary_i18n=item.summary_i18n,
+            salary=item.salary,
             skills=[skill.name_i18n for skill in item.skills if skill.core],
             course_count=_count(item, programs),
             fit=_fit(item, standing),
@@ -207,6 +211,7 @@ async def detail(
         slug=item.slug,
         title_i18n=item.title_i18n,
         summary_i18n=item.summary_i18n,
+        salary=item.salary,
         vacancy_query=item.vacancy_query,
         skills=skills,
         course_count=_count(item, programs),

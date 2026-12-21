@@ -12,6 +12,22 @@ class SkillMarkIn(BaseModel):
     standing: SkillStanding
 
 
+class SalarySource(BaseModel):
+    name: str
+    url: str
+    year: int
+
+
+class SalaryHint(BaseModel):
+    """What the work pays a month, in millions of soum, as a named source
+    published it: a range, a floor, or a typical figure. Never our estimate."""
+
+    low: int | None = None
+    high: int | None = None
+    typical: int | None = None
+    source: SalarySource
+
+
 class ProfessionFit(BaseModel):
     """Her core skills on a profession. Absent for a visitor."""
 
@@ -25,6 +41,7 @@ class ProfessionRead(BaseModel):
     slug: str
     title_i18n: dict
     summary_i18n: dict
+    salary: SalaryHint
     #: Core skills only, in learning order.
     skills: list[dict] = []
     course_count: int = 0
@@ -49,6 +66,7 @@ class ProfessionDetail(BaseModel):
     slug: str
     title_i18n: dict
     summary_i18n: dict
+    salary: SalaryHint
     #: What to search the job board for.
     vacancy_query: str
     skills: list[ProfessionSkillRead] = []

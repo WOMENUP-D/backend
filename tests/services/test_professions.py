@@ -79,3 +79,13 @@ def test_a_shared_skill_means_the_same_everywhere(items):
     for item in items:
         for skill in item.skills:
             assert names.setdefault(skill.slug, skill.name_i18n) == skill.name_i18n, skill.slug
+
+
+def test_every_salary_is_sourced_and_makes_sense(items):
+    for item in items:
+        pay = item.salary
+        assert pay.source.url.startswith("https://") and pay.source.name, item.slug
+        # A range or a floor, or one typical figure — never both, never neither.
+        assert (pay.low is None) != (pay.typical is None), item.slug
+        if pay.high is not None:
+            assert pay.low is not None and pay.low < pay.high, item.slug
