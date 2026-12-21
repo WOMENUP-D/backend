@@ -690,6 +690,14 @@ class ProficiencyLevel(StrEnum):
     EXPERT = "expert"
 
 
+class SkillStanding(StrEnum):
+    """Where she stands on a skill a profession asks for."""
+
+    KNOWN = "known"
+    LEARNING = "learning"
+    MISSING = "missing"
+
+
 class SkillStatus(StrEnum):
     """How well the platform knows she has a skill.
 

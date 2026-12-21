@@ -26,6 +26,7 @@ from app.models.organization import Organization, OrganizationInvitation, Organi
 from app.models.plan import DevelopmentPlan, PlanItem
 from app.models.portfolio import PortfolioProject
 from app.models.practice import PracticalTask, TaskAttempt
+from app.models.profession import ProfessionSkillMark
 from app.models.profile import Goal, Profile
 from app.models.program import (
     Certificate,
@@ -40,6 +41,7 @@ from app.models.user import OtpChallenge, User, UserRole
 from app.models.vacancy import VacancyCourseSuggestion
 
 __all__ = [
+    "ProfessionSkillMark",
     "AiInteraction",
     "AnalyticsEvent",
     "AssistantConversation",
