@@ -364,7 +364,7 @@ def parse_choice(payload: dict[str, Any] | None, candidates: list[Scored]) -> li
 # ---------------------------------------------------------------------------
 
 
-def _brief(program: Program) -> ProgramBrief:
+def program_brief(program: Program) -> ProgramBrief:
     return ProgramBrief(
         id=program.id,
         slug=program.slug,
@@ -437,7 +437,7 @@ async def _read_cache(
             return None
     items = [
         SuggestedCourse(
-            program=_brief(programs[program_id]),
+            program=program_brief(programs[program_id]),
             covers=_clean_covers(entry.get("covers")),
             reason_i18n=(
                 entry.get("reason_i18n") if isinstance(entry.get("reason_i18n"), dict) else {}
@@ -480,7 +480,9 @@ class Choice:
     def items(self) -> list[SuggestedCourse]:
         return [
             SuggestedCourse(
-                program=_brief(item.program), covers=item.covers, reason_i18n=item.reason_i18n
+                program=program_brief(item.program),
+                covers=item.covers,
+                reason_i18n=item.reason_i18n,
             )
             for item in self.picks
         ]

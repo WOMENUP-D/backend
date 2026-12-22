@@ -25,6 +25,7 @@ from app.core.config import settings
 from app.models.audit import AiInteraction
 from app.models.auth_token import RevokedToken
 from app.models.conversation import AssistantConversation
+from app.models.profession import ProfessionSkillMark
 from app.models.rate_limit import AuthThrottle
 from app.models.user import OtpChallenge
 
@@ -111,13 +112,15 @@ async def erase_user(
 ) -> None:
     """What erasure removes beyond the account row: the text of her
     conversations with the assistant — the trace excerpts and the saved
-    conversation list — and any one-time codes addressed to her. The traces
-    stay, blank; the aggregate figures stay, anonymous."""
+    conversation list — her marks on profession skills, and any one-time codes
+    addressed to her. The traces stay, blank; the aggregate figures stay,
+    anonymous."""
     # The list would go with the account row (ON DELETE CASCADE); removed here
     # as well so erasure does not depend on how the row itself is retired.
     await session.execute(
         delete(AssistantConversation).where(AssistantConversation.user_id == user_id)
     )
+    await session.execute(delete(ProfessionSkillMark).where(ProfessionSkillMark.user_id == user_id))
     await session.execute(
         update(AiInteraction)
         .where(AiInteraction.user_id == user_id)

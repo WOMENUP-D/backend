@@ -1,0 +1,775 @@
+{
+ "version": 1,
+ "professions": [
+  {
+   "slug": "python-developer",
+   "query": "Python",
+   "title": {"uz": "Python dasturçi", "ru": "Python-разработчик", "en": "Python developer"},
+   "summary": {"uz": "Saytlar, botlar va xizmatlarning içki qismini yozadi: maʼlumotni qabul qiladi, saqlaydi va qayta işlaydi.", "ru": "Пишет внутреннюю часть сайтов, ботов и сервисов: принимает, хранит и обрабатывает данные.", "en": "Writes the inner workings of sites, bots and services: takes data in, stores it and processes it."},
+   "skills": [
+    {
+     "slug": "python",
+     "name": {"uz": "Python", "ru": "Python", "en": "Python"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-pythonda-dasturlash-asoslari",
+      "stepik-58852",
+      "stepik-68343"
+     ]
+    },
+    {
+     "slug": "sql",
+     "name": {"uz": "SQL va maʼlumotlar bazalari", "ru": "SQL и базы данных", "en": "SQL and databases"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-postgresql-darslari-pgadminda",
+      "stepik-63054",
+      "stepik-191774"
+     ],
+     "skill": "sql"
+    },
+    {
+     "slug": "git",
+     "name": {"uz": "Git", "ru": "Git", "en": "Git"},
+     "need": "core",
+     "courses": [
+      "stepik-252829",
+      "stepik-3145"
+     ],
+     "skill": "git"
+    },
+    {
+     "slug": "django",
+     "name": {"uz": "Django", "ru": "Django", "en": "Django"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-django-asoslari",
+      "stepik-177769"
+     ],
+     "skill": "django"
+    },
+    {
+     "slug": "algorithms",
+     "name": {"uz": "Algoritmlar", "ru": "Алгоритмы", "en": "Algorithms"},
+     "need": "plus",
+     "courses": [
+      "stepik-217",
+      "stepik-1547"
+     ],
+     "skill": "algorithms"
+    },
+    {
+     "slug": "docker",
+     "name": {"uz": "Docker", "ru": "Docker", "en": "Docker"},
+     "need": "plus",
+     "courses": [
+      "ochiqkurs-docker",
+      "stepik-253174",
+      "stepik-123300"
+     ],
+     "skill": "docker"
+    },
+    {
+     "slug": "it-english",
+     "name": {"uz": "IT uçun ingliz tili", "ru": "Английский для IT", "en": "English for IT"},
+     "need": "plus",
+     "courses": [
+      "stepik-226887"
+     ],
+     "skill": "english"
+    }
+   ],
+   "salary": {
+    "low": 8,
+    "high": 30,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "data-analyst",
+   "query": "аналитик данных",
+   "title": {"uz": "Maʼlumotlar tahlilçisi", "ru": "Аналитик данных", "en": "Data analyst"},
+   "summary": {"uz": "Raqamlardan javob topadi: jadval va bazalarni tahlil qiladi, natijani tuşunarli hisobotga aylantiradi.", "ru": "Находит ответы в цифрах: разбирает таблицы и базы, превращает результат в понятный отчёт.", "en": "Finds answers in numbers: works through tables and databases and turns the result into a clear report."},
+   "skills": [
+    {
+     "slug": "excel",
+     "name": {"uz": "Excel", "ru": "Excel", "en": "Excel"},
+     "need": "core",
+     "courses": [
+      "stepik-229047",
+      "stepik-247709"
+     ],
+     "skill": "excel"
+    },
+    {
+     "slug": "sql",
+     "name": {"uz": "SQL va maʼlumotlar bazalari", "ru": "SQL и базы данных", "en": "SQL and databases"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-postgresql-darslari-pgadminda",
+      "stepik-191774",
+      "stepik-63054"
+     ],
+     "skill": "sql"
+    },
+    {
+     "slug": "statistics",
+     "name": {"uz": "Statistika", "ru": "Статистика", "en": "Statistics"},
+     "need": "core",
+     "courses": [
+      "stepik-76",
+      "stepik-524"
+     ],
+     "skill": "statistics"
+    },
+    {
+     "slug": "python",
+     "name": {"uz": "Python", "ru": "Python", "en": "Python"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-pythonda-dasturlash-asoslari",
+      "stepik-58852"
+     ]
+    },
+    {
+     "slug": "pandas",
+     "name": {"uz": "Pandas", "ru": "Pandas", "en": "Pandas"},
+     "need": "core",
+     "courses": [
+      "stepik-126333",
+      "stepik-187506"
+     ]
+    },
+    {
+     "slug": "charts",
+     "name": {"uz": "Maʼlumotlarni körgazmali qiliş", "ru": "Визуализация данных", "en": "Data visualisation"},
+     "need": "core",
+     "courses": [
+      "stepik-250190"
+     ]
+    },
+    {
+     "slug": "power-bi",
+     "name": {"uz": "Power BI", "ru": "Power BI", "en": "Power BI"},
+     "need": "plus",
+     "courses": []
+    },
+    {
+     "slug": "it-english",
+     "name": {"uz": "IT uçun ingliz tili", "ru": "Английский для IT", "en": "English for IT"},
+     "need": "plus",
+     "courses": [
+      "stepik-226887"
+     ],
+     "skill": "english"
+    }
+   ],
+   "salary": {
+    "low": 6,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "data-scientist",
+   "query": "Data Scientist",
+   "title": {"uz": "Data Scientist", "ru": "Data Scientist", "en": "Data scientist"},
+   "summary": {"uz": "Maʼlumotlar asosida başorat qiladigan modellar quradi: talabni, xavfni yoki xaridor tanlovini oldindan köradi.", "ru": "Строит модели, которые предсказывают по данным: спрос, риск или выбор покупателя.", "en": "Builds models that predict from data: demand, risk or what a customer will choose."},
+   "skills": [
+    {
+     "slug": "python",
+     "name": {"uz": "Python", "ru": "Python", "en": "Python"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-pythonda-dasturlash-asoslari",
+      "stepik-58852",
+      "stepik-68343"
+     ]
+    },
+    {
+     "slug": "maths",
+     "name": {"uz": "Matematika", "ru": "Математика", "en": "Mathematics"},
+     "need": "core",
+     "courses": [
+      "stepik-3356"
+     ],
+     "skill": "mathematics"
+    },
+    {
+     "slug": "statistics",
+     "name": {"uz": "Statistika", "ru": "Статистика", "en": "Statistics"},
+     "need": "core",
+     "courses": [
+      "stepik-76",
+      "stepik-524",
+      "stepik-201739"
+     ],
+     "skill": "statistics"
+    },
+    {
+     "slug": "pandas",
+     "name": {"uz": "Pandas", "ru": "Pandas", "en": "Pandas"},
+     "need": "core",
+     "courses": [
+      "stepik-126333",
+      "stepik-187506"
+     ]
+    },
+    {
+     "slug": "machine-learning",
+     "name": {"uz": "Maşinaviy örganiş", "ru": "Машинное обучение", "en": "Machine learning"},
+     "need": "core",
+     "courses": [
+      "stepik-4852",
+      "stepik-209247",
+      "stepik-8057"
+     ],
+     "skill": "machine-learning"
+    },
+    {
+     "slug": "sql",
+     "name": {"uz": "SQL va maʼlumotlar bazalari", "ru": "SQL и базы данных", "en": "SQL and databases"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-postgresql-darslari-pgadminda",
+      "stepik-63054",
+      "stepik-191774"
+     ],
+     "skill": "sql"
+    },
+    {
+     "slug": "git",
+     "name": {"uz": "Git", "ru": "Git", "en": "Git"},
+     "need": "plus",
+     "courses": [
+      "stepik-252829",
+      "stepik-3145"
+     ],
+     "skill": "git"
+    },
+    {
+     "slug": "it-english",
+     "name": {"uz": "IT uçun ingliz tili", "ru": "Английский для IT", "en": "English for IT"},
+     "need": "plus",
+     "courses": [
+      "stepik-226887"
+     ],
+     "skill": "english"
+    }
+   ],
+   "salary": {
+    "low": 8,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "qa-tester",
+   "query": "тестировщик",
+   "title": {"uz": "Testlovçi (QA)", "ru": "Тестировщик (QA)", "en": "QA tester"},
+   "summary": {"uz": "Dastur va saytlardagi xatolarni foydalanuvçidan oldin topadi va ularni aniq tasvirlab beradi.", "ru": "Находит ошибки в программах и сайтах раньше пользователей и точно их описывает.", "en": "Finds faults in apps and sites before users do, and describes them precisely."},
+   "skills": [
+    {
+     "slug": "testing",
+     "name": {"uz": "Testlaş asoslari", "ru": "Основы тестирования", "en": "Testing basics"},
+     "need": "core",
+     "courses": [
+      "stepik-171826",
+      "stepik-118842"
+     ],
+     "skill": "testing"
+    },
+    {
+     "slug": "test-design",
+     "name": {"uz": "Test-dizayn", "ru": "Тест-дизайн", "en": "Test design"},
+     "need": "core",
+     "courses": [
+      "stepik-293587"
+     ]
+    },
+    {
+     "slug": "api-testing",
+     "name": {"uz": "API testlaş va Postman", "ru": "Тестирование API и Postman", "en": "API testing and Postman"},
+     "need": "core",
+     "courses": [
+      "stepik-120679"
+     ]
+    },
+    {
+     "slug": "sql",
+     "name": {"uz": "SQL va maʼlumotlar bazalari", "ru": "SQL и базы данных", "en": "SQL and databases"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-postgresql-darslari-pgadminda",
+      "stepik-63054",
+      "stepik-191774"
+     ],
+     "skill": "sql"
+    },
+    {
+     "slug": "linux",
+     "name": {"uz": "Linux buyruq qatori", "ru": "Командная строка Linux", "en": "Linux command line"},
+     "need": "plus",
+     "courses": [
+      "stepik-124646",
+      "stepik-245048"
+     ],
+     "skill": "linux"
+    },
+    {
+     "slug": "test-automation",
+     "name": {"uz": "Avtotestlar", "ru": "Автотесты", "en": "Test automation"},
+     "need": "plus",
+     "courses": [
+      "stepik-575",
+      "stepik-128626"
+     ]
+    }
+   ],
+   "salary": {
+    "low": 5,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "web-developer",
+   "query": "frontend",
+   "title": {"uz": "Veb-dasturçi", "ru": "Веб-разработчик", "en": "Web developer"},
+   "summary": {"uz": "Brauzerda oçiladigan sahifalarni yaratadi: körinişi, tugmalari va harakati uning işi.", "ru": "Создаёт страницы, которые открываются в браузере: их вид, кнопки и поведение.", "en": "Builds the pages that open in a browser: how they look, what the buttons do and how they behave."},
+   "skills": [
+    {
+     "slug": "html-css",
+     "name": {"uz": "HTML, CSS", "ru": "HTML, CSS", "en": "HTML, CSS"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-htmlda-dasturlash",
+      "ochiqkurs-css-asoslari",
+      "stepik-38218"
+     ],
+     "skill": "html-css"
+    },
+    {
+     "slug": "javascript",
+     "name": {"uz": "JavaScript", "ru": "JavaScript", "en": "JavaScript"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-javascript-darslari",
+      "stepik-180784",
+      "stepik-2223"
+     ],
+     "skill": "javascript"
+    },
+    {
+     "slug": "git",
+     "name": {"uz": "Git", "ru": "Git", "en": "Git"},
+     "need": "core",
+     "courses": [
+      "stepik-252829",
+      "stepik-3145"
+     ],
+     "skill": "git"
+    },
+    {
+     "slug": "typescript",
+     "name": {"uz": "TypeScript", "ru": "TypeScript", "en": "TypeScript"},
+     "need": "plus",
+     "courses": [
+      "stepik-120959"
+     ]
+    },
+    {
+     "slug": "react",
+     "name": {"uz": "React", "ru": "React", "en": "React"},
+     "need": "core",
+     "courses": [
+      "stepik-210768"
+     ],
+     "note": {"uz": "Bu kurs yangi boşlovçilar uçun emas: avval JavaScript va TypeScriptni örganing.", "ru": "Курс не для новичков: сначала пройдите JavaScript и TypeScript.", "en": "Not a beginners' course: take JavaScript and TypeScript first."}
+    },
+    {
+     "slug": "it-english",
+     "name": {"uz": "IT uçun ingliz tili", "ru": "Английский для IT", "en": "English for IT"},
+     "need": "plus",
+     "courses": [
+      "stepik-226887"
+     ],
+     "skill": "english"
+    }
+   ],
+   "salary": {
+    "low": 8,
+    "high": 30,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "java-developer",
+   "query": "Java",
+   "title": {"uz": "Java dasturçi", "ru": "Java-разработчик", "en": "Java developer"},
+   "summary": {"uz": "Banklar, dökonlar va yirik kompaniyalar işlatadigan katta tizimlarni yozadi.", "ru": "Пишет большие системы, которыми пользуются банки, магазины и крупные компании.", "en": "Writes the large systems that banks, shops and big companies run on."},
+   "skills": [
+    {
+     "slug": "java",
+     "name": {"uz": "Java", "ru": "Java", "en": "Java"},
+     "need": "core",
+     "courses": [
+      "stepik-90684",
+      "stepik-187"
+     ],
+     "skill": "java"
+    },
+    {
+     "slug": "sql",
+     "name": {"uz": "SQL va maʼlumotlar bazalari", "ru": "SQL и базы данных", "en": "SQL and databases"},
+     "need": "core",
+     "courses": [
+      "ochiqkurs-postgresql-darslari-pgadminda",
+      "stepik-63054",
+      "stepik-191774"
+     ],
+     "skill": "sql"
+    },
+    {
+     "slug": "git",
+     "name": {"uz": "Git", "ru": "Git", "en": "Git"},
+     "need": "core",
+     "courses": [
+      "stepik-252829",
+      "stepik-3145"
+     ],
+     "skill": "git"
+    },
+    {
+     "slug": "spring",
+     "name": {"uz": "Spring Boot", "ru": "Spring Boot", "en": "Spring Boot"},
+     "need": "core",
+     "courses": [
+      "stepik-90739"
+     ]
+    },
+    {
+     "slug": "algorithms",
+     "name": {"uz": "Algoritmlar", "ru": "Алгоритмы", "en": "Algorithms"},
+     "need": "plus",
+     "courses": [
+      "stepik-184582",
+      "stepik-217"
+     ],
+     "skill": "algorithms"
+    },
+    {
+     "slug": "docker",
+     "name": {"uz": "Docker", "ru": "Docker", "en": "Docker"},
+     "need": "plus",
+     "courses": [
+      "ochiqkurs-docker",
+      "stepik-253174",
+      "stepik-123300"
+     ],
+     "skill": "docker"
+    },
+    {
+     "slug": "it-english",
+     "name": {"uz": "IT uçun ingliz tili", "ru": "Английский для IT", "en": "English for IT"},
+     "need": "plus",
+     "courses": [
+      "stepik-226887"
+     ],
+     "skill": "english"
+    }
+   ],
+   "salary": {
+    "low": 8,
+    "high": 30,
+    "source": {
+     "name": "Proweb",
+     "url": "https://proweb.uz/ru/blog/post/skolko-zarabatyvayut-programmisty-v-2026-godu-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "accountant",
+   "query": "бухгалтер",
+   "title": {"uz": "Buxgalter", "ru": "Бухгалтер", "en": "Accountant"},
+   "summary": {"uz": "Korxonaning kirim-çiqimini hisobga oladi, hujjatlarni yuritadi va hisobot topşiradi.", "ru": "Учитывает доходы и расходы предприятия, ведёт документы и сдаёт отчётность.", "en": "Records what a business earns and spends, keeps the paperwork and files the reports."},
+   "skills": [
+    {
+     "slug": "accounting",
+     "name": {"uz": "Buxgalteriya hisobi", "ru": "Бухгалтерский учёт", "en": "Bookkeeping"},
+     "need": "core",
+     "courses": [
+      "stepik-125763",
+      "stepik-122651",
+      "stepik-109232"
+     ],
+     "skill": "accounting",
+     "note": {"uz": "Kurslar Rossiya platformasida: hisobvaraqlar rejasi va qoidalarni Özbekiston qonunçiligi bilan soliştiring.", "ru": "Курсы с российской платформы: план счетов и правила сверяйте с законодательством Узбекистана.", "en": "These courses come from a Russian platform: check the chart of accounts and the rules against Uzbek law."}
+    },
+    {
+     "slug": "uz-tax",
+     "name": {"uz": "Özbekiston soliqlari", "ru": "Налоги Узбекистана", "en": "Taxes in Uzbekistan"},
+     "need": "core",
+     "courses": []
+    },
+    {
+     "slug": "1c",
+     "name": {"uz": "1C:Buxgalteriya", "ru": "1С:Бухгалтерия", "en": "1C:Accounting"},
+     "need": "core",
+     "courses": [
+      "stepik-54657"
+     ],
+     "skill": "1c"
+    },
+    {
+     "slug": "excel",
+     "name": {"uz": "Excel", "ru": "Excel", "en": "Excel"},
+     "need": "core",
+     "courses": [
+      "stepik-229047",
+      "stepik-115156"
+     ],
+     "skill": "excel"
+    }
+   ],
+   "salary": {
+    "low": 5,
+    "high": 11,
+    "source": {
+     "name": "Cloz.uz",
+     "url": "https://cloz.uz/ru/blog/zarplaty-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "marketer",
+   "query": "маркетолог",
+   "title": {"uz": "Marketolog", "ru": "Маркетолог", "en": "Marketer"},
+   "summary": {"uz": "Mahsulot kimga kerakligini aniqlaydi va öşa odamlarga yetib boradigan reklama hamda kontentni rejalaştiradi.", "ru": "Выясняет, кому нужен продукт, и планирует рекламу и контент, которые дойдут до этих людей.", "en": "Works out who needs a product, then plans the advertising and content that will reach them."},
+   "skills": [
+    {
+     "slug": "marketing",
+     "name": {"uz": "Internet-marketing", "ru": "Интернет-маркетинг", "en": "Online marketing"},
+     "need": "core",
+     "courses": [
+      "stepik-4350",
+      "stepik-91389",
+      "coursera-foundations-of-digital-marketing-and-e-commerce"
+     ],
+     "skill": "marketing"
+    },
+    {
+     "slug": "content",
+     "name": {"uz": "Kontent", "ru": "Контент", "en": "Content"},
+     "need": "core",
+     "courses": [
+      "stepik-105642"
+     ],
+     "skill": "content-marketing"
+    },
+    {
+     "slug": "smm",
+     "name": {"uz": "SMM", "ru": "SMM", "en": "SMM"},
+     "need": "core",
+     "courses": [],
+     "skill": "smm"
+    },
+    {
+     "slug": "analytics",
+     "name": {"uz": "Marketing tahlili", "ru": "Маркетинговая аналитика", "en": "Marketing analytics"},
+     "need": "core",
+     "courses": [
+      "stepik-170896",
+      "stepik-238765"
+     ]
+    },
+    {
+     "slug": "ads",
+     "name": {"uz": "Kontekst reklama", "ru": "Контекстная реклама", "en": "Search advertising"},
+     "need": "plus",
+     "courses": [
+      "stepik-94835"
+     ]
+    },
+    {
+     "slug": "figma",
+     "name": {"uz": "Figma", "ru": "Figma", "en": "Figma"},
+     "need": "plus",
+     "courses": [
+      "stepik-250391"
+     ]
+    }
+   ],
+   "salary": {
+    "low": 5,
+    "high": 12,
+    "source": {
+     "name": "Cloz.uz",
+     "url": "https://cloz.uz/ru/blog/zarplaty-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "ux-ui-designer",
+   "query": "UX/UI дизайнер",
+   "title": {"uz": "UX/UI dizayner", "ru": "UX/UI-дизайнер", "en": "UX/UI designer"},
+   "summary": {"uz": "Ilova va saytlarni qulay qiladi: ekranlarni çizadi va odamlar ulardan qanday foydalanişini tekşiradi.", "ru": "Делает приложения и сайты удобными: рисует экраны и проверяет, как люди ими пользуются.", "en": "Makes apps and sites easy to use: draws the screens and checks how people get on with them."},
+   "skills": [
+    {
+     "slug": "figma",
+     "name": {"uz": "Figma", "ru": "Figma", "en": "Figma"},
+     "need": "core",
+     "courses": [
+      "stepik-250391",
+      "stepik-248982"
+     ]
+    },
+    {
+     "slug": "ui",
+     "name": {"uz": "Interfeys dizayni (UI)", "ru": "Дизайн интерфейсов (UI)", "en": "Interface design (UI)"},
+     "need": "core",
+     "courses": [
+      "stepik-159475",
+      "stepik-53334"
+     ],
+     "skill": "design"
+    },
+    {
+     "slug": "ux",
+     "name": {"uz": "Foydalanuvçi tajribasi (UX)", "ru": "Опыт пользователя (UX)", "en": "User experience (UX)"},
+     "need": "core",
+     "courses": [
+      "stepik-98403",
+      "coursera-ibm-ui-ux-designer"
+     ]
+    },
+    {
+     "slug": "visual",
+     "name": {"uz": "Dizayn asoslari", "ru": "Основы дизайна", "en": "Design basics"},
+     "need": "core",
+     "courses": [
+      "stepik-94293"
+     ]
+    },
+    {
+     "slug": "photoshop",
+     "name": {"uz": "Photoshop", "ru": "Photoshop", "en": "Photoshop"},
+     "need": "plus",
+     "courses": [
+      "stepik-175342"
+     ],
+     "skill": "photoshop"
+    },
+    {
+     "slug": "html-css",
+     "name": {"uz": "HTML, CSS", "ru": "HTML, CSS", "en": "HTML, CSS"},
+     "need": "plus",
+     "courses": [
+      "ochiqkurs-htmlda-dasturlash",
+      "stepik-38218"
+     ],
+     "skill": "html-css"
+    }
+   ],
+   "salary": {
+    "typical": 10,
+    "source": {
+     "name": "Joobsi",
+     "url": "https://uz.joobsi.com/jobs/%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80/%D1%82%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82/",
+     "year": 2026
+    }
+   }
+  },
+  {
+   "slug": "sales-manager",
+   "query": "менеджер по продажам",
+   "title": {"uz": "Savdo menejeri", "ru": "Менеджер по продажам", "en": "Sales manager"},
+   "summary": {"uz": "Mijozga nima kerakligini aniqlaydi, mos yeçimni taklif qiladi va kelişuvni oxiriga yetkazadi.", "ru": "Выясняет, что нужно клиенту, предлагает подходящее решение и доводит сделку до конца.", "en": "Finds out what a customer needs, offers the right thing and sees the deal through."},
+   "skills": [
+    {
+     "slug": "sales",
+     "name": {"uz": "Savdo", "ru": "Продажи", "en": "Selling"},
+     "need": "core",
+     "courses": [
+      "stepik-117202",
+      "stepik-69348"
+     ],
+     "skill": "sales"
+    },
+    {
+     "slug": "customers",
+     "name": {"uz": "Mijozlar bilan işlaş", "ru": "Работа с клиентами", "en": "Customer care"},
+     "need": "core",
+     "courses": [
+      "stepik-181124"
+     ],
+     "skill": "customer-service"
+    },
+    {
+     "slug": "negotiation",
+     "name": {"uz": "Muzokaralar", "ru": "Переговоры", "en": "Negotiation"},
+     "need": "core",
+     "courses": [
+      "coursera-negotiation-skills"
+     ],
+     "skill": "negotiation"
+    },
+    {
+     "slug": "crm",
+     "name": {"uz": "CRM", "ru": "CRM", "en": "CRM"},
+     "need": "core",
+     "courses": [
+      "stepik-86470"
+     ]
+    },
+    {
+     "slug": "presentation",
+     "name": {"uz": "Taqdimot", "ru": "Презентация", "en": "Presenting"},
+     "need": "plus",
+     "courses": [
+      "stepik-102681"
+     ],
+     "skill": "presentation"
+    },
+    {
+     "slug": "excel",
+     "name": {"uz": "Excel", "ru": "Excel", "en": "Excel"},
+     "need": "plus",
+     "courses": [
+      "stepik-229047"
+     ],
+     "skill": "excel"
+    }
+   ],
+   "salary": {
+    "low": 4,
+    "high": 10,
+    "source": {
+     "name": "Cloz.uz",
+     "url": "https://cloz.uz/ru/blog/zarplaty-v-uzbekistane",
+     "year": 2026
+    }
+   }
+  }
+ ]
+}

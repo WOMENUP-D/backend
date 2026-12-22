@@ -24,6 +24,7 @@ from app.api import (
     plans,
     portfolio,
     practical_tasks,
+    professions,
     programs,
     results,
     skills,
@@ -41,6 +42,7 @@ api_router.include_router(plans.router)
 api_router.include_router(programs.router)
 api_router.include_router(learning_paths.router)
 api_router.include_router(career_paths.router)
+api_router.include_router(professions.router)
 api_router.include_router(practical_tasks.router)
 api_router.include_router(portfolio.router)
 api_router.include_router(skills.router)
